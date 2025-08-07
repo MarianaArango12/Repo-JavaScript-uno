@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>🎯Mini proyecto: Aprende addEventListerner</h1>
+
+    <!--Ejercicio 1: clic en botón -->
+    <section>
+        <h2>1. Botón que cambia texto</h2>
+        <button id="botonTexto">Haz clic aqui</button>
+        <p id="mensajeTexto">Esperando clic...</p>
+    </section>
+
+    <!--Ejercicio 2: Caja que cambia de color -->
+    <section>
+        <h2>2. caja que cambia de color con el mause</h2>
+        <div id="cajaColores" class="caja"></div>
+        
+    </section>
+
+    <!--Ejercicio 3: Tecla precionada-->
+    <section>
+        <h2>3. Mostrar la tecla presionada</h2>
+        <input type="text" id="inputTecla" placeholder="Escribe algo">
+        <p id="teclaMostrada">Presiona una tecla</p>
+    </section>
+
+    <!--Ejercicio 4: contador -->
+    <section>
+         <h2>4. contador con botones</h2>
+         <button id="btnSumar">➕</button>
+         <button id="btnRestar">➖</button>
+         <p id="contador">0</p>
+    </section>
+
+    <!--Ejercicio 5: Doble clic cambia color -->
+    <section id="selecciónDobleClick">
+        <h2>5. doble clic cambai color de fondo</h2>
+        <p>Doble clic en esta sección para cambiar su color</p>
+    </section>
+
+    <!--Ejercicio 6: validar email-->
+    <section>
+       <h2>6. validar formato de email</h2> 
+       <input type="text" id="emailInput" placeholder="Escribe tu email">
+    </section>
+
+    <!--Ejercicio 7: Temporizador simple-->
+    <section>
+        <h2>7. Temporizador</h2> 
+        <button id="iniciarTemporizador">Iniciar</button>
+        <p id="temporizador">0 segundos</p>
+    </section>
+
+    <!--Ejercicio 8: Boton que desactiva otro boton-->
+    <section>
+        <h2>8. Desactivar boton yactivar otro</h2>
+        <button id="btnDesactivar">Desactivar el otro</button>
+        <button id="btnDesactivado">Yo sere desactivado</button>
+        <button id="btnActivar">Activarme cuando desactiven</button>     
+    </section>
+
+    <!--Ejercicio 9: Mostar/ocultar caja-->
+    <section>
+        <h2>9. Togle: Mostar/Ocultar caja</h2>
+        <button id="btnToggleCaja">Mostar/Ocultar</button> 
+        <div id="toggleCaja" class="caja" style="display: nome;"></div>
+    </section>
+
+    <!--Ejercicio 10: Cambiar imagen al pasar el mouse-->
+    <section>
+        <h2>10. Imagen con efecto hover</h2>
+        <img id="imagenHover" src="imagenes/futuro.png" alt="imagen" width="150">
+    </section>
+    <!--Ejercicio 11: Scroll - mensaje-->
+
+    <section>
+        <h2>11. Dectectar scroll en página</h2>
+        <p id="mensajeScroll" class="scrollMensaje" style="display:none;">📜 Estas haciendo scroll...</p>
+    </section>
+
+    <!--Ejercicio 12: Focus y blur en input-->
+    <section>
+        <h2>12. imput con focus y blur</h2>
+        <input type="text" id="inputFocusBlur" placeholder="Enfócame y desenfócame">
+    </section>
+
+     <!--Ejercicio 13: Evento chage en selec -->
+     <section>
+        <h2>13. selección con select</h2>
+        <select id="selectColores">
+            <option value="">--selecciona un color</option>
+            <option value="Rojo">Rojo</option>
+            <option value="verde">verde</option>
+            <option value="azul">azul</option>
+            <option value="amarillo">amarillo</option>
+        </select>
+        <p id="colorSeleccionado">Color seleccionado: ninguno</p>
+     </section>
+
+      <!--Ejercicio 14: Resize ventana -->
+      <section>
+        <h2>14. Mostrar tamaño de ventana (resize)</h2>
+        <p id="tamañoVentana">Ancho x Alto</p>
+      </section>
+
+      <!--Ejercicio 15: Validación de formulario -->
+      <section>
+        <h2>15. Validar rormulario simple</h2>
+        <form id="formularioSimple">
+            <input type="text" id="nombreForm" placeholder="Nombre">
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="mensajeForm"></p>
+      </section>
+
+      <script src="ja/main.js"></script>
+         
+</body>
+</html>
